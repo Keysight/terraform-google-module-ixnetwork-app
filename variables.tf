@@ -28,7 +28,7 @@ MachineType must be one of the following types:
 }
 
 variable "MarketplaceImageName" {
-	default = "ixnetwork-cloud-gcp-26-0-2601-6-security-update-2"
+	default = "ixnetwork-cloud-gcp-26-3-3101-4"
 	description = "Identifier for image"
 	type = string
 }
@@ -92,7 +92,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "26.0.0"
+	default = "26.3.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
